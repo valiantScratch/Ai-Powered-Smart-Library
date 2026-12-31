@@ -1,0 +1,33 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Local tooling and database exports may contain workspace settings or member data.
+/.claude/
+/librarymanagement.sql
+/database/backups/*.sql
+
+# Uploaded book covers are local content, not application source.
+/Bookcover/*.jpg
+/storage/app/public/book-covers/*.jpg

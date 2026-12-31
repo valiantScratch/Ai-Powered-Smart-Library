@@ -1,0 +1,46 @@
+/*
+ * Project-specific styles only.
+ *
+ * Bootstrap 5's CSS/JS is loaded from a CDN in resources/views/layouts/app.blade.php,
+ * so it does not need to be imported/bundled here. This file just holds small
+ * tweaks/overrides on top of Bootstrap for this project (e.g. sidebar, chatbot widget).
+ */
+
+body {
+    background-color: #f5f7fa;
+}
+
+/* Fixed-position floating button that opens the AI chatbot widget (see chatbot/widget.blade.php). */
+.chatbot-toggle-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1050;
+}
+
+.chatbot-window {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 350px;
+    max-width: 90vw;
+    height: 450px;
+    max-height: 70vh;
+    z-index: 1050;
+    display: none;
+}
+
+.chatbot-window.open {
+    display: flex;
+    flex-direction: column;
+}
+
+.chatbot-messages {
+    flex: 1;
+    overflow-y: auto;
+}
+
+/* Simple left-hand navigation used on admin/member dashboard layouts. */
+.sidebar .nav-link.active {
+    font-weight: 600;
+}
